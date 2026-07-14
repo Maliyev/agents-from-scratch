@@ -1,0 +1,17 @@
+# Python virtual environments
+**/.venv/
+
+# Python-generated files
+**/__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+**/.env
+
+# IDE and editor settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
